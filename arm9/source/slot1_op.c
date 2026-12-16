@@ -130,7 +130,7 @@ static void Blowfish_Init(BlowfishCtx* ctx, u32 game_code, int level) {
 	};
 	
 	for (int l = 0; l < level; l++) {
-		if (l == 3) {
+		if (l == 2) {
 			keycode[1] <<= 1;
 			keycode[2] >>= 1;
 		}
