@@ -61,7 +61,7 @@ clean:
 	@echo "  CLEAN"
 	$(V)$(MAKE) -f Makefile.arm9 clean --no-print-directory
 	$(V)$(MAKE) -f Makefile.arm7 clean --no-print-directory
-	$(V)$(RM) $(ROM) $(CIA) build compile_commands.json
+	$(V)$(RM) $(ROM) $(DSI) $(CIA) build compile_commands.json
 
 arm9:
 	$(V)+$(MAKE) -f Makefile.arm9 COMPDB=$(COMPDB) --no-print-directory
